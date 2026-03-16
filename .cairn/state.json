@@ -1,0 +1,15 @@
+{
+  "project": "",
+  "target": "railway",
+  "resources": {
+    "railway:project": {
+      "id": "88eb5d7f-c873-4e6c-8c19-9f67867af49d",
+      "envId": "a456ffb3-2840-4556-a3e5-1485a09eea1c"
+    },
+    "railway:pg:main": {
+      "serviceId": "926ee633-7db3-4577-bdf3-3e80e8634537",
+      "name": "postgres-main"
+    }
+  },
+  "lastDeployedAt": "2026-03-16T07:11:01.293Z"
+}
